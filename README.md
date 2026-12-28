@@ -57,25 +57,29 @@ Rather than stopping at model training, this project integrates the trained mode
 
 ## 🖥️ Application Showcase
 
-The following screenshots demonstrate the application interface, prediction output, and backend API testing workflow.
-
 ### 01. Application Homepage
 
 The main interface where users enter Airbnb listing information.
 
-![NYC Airbnb Predictor Homepage](./screenshots/homepage.png)
+![Application Homepage](./NYC-Airbnb-Room-Type-Predictor/screenshots/homepage.png)
+
+---
 
 ### 02. Prediction Result
 
 The prediction screen displaying the predicted room category and probability information.
 
-![NYC Airbnb Prediction Result](./screenshots/prediction-result.png)
+![Prediction Result](./NYC-Airbnb-Room-Type-Predictor/screenshots/prediction-result.png)
+
+---
 
 ### 03. API Documentation and Testing
 
 The FastAPI Swagger interface used to inspect and test the prediction endpoint.
 
-![NYC Airbnb FastAPI Test](./screenshots/api-test.png)
+![API Documentation](./NYC-Airbnb-Room-Type-Predictor/screenshots/api-test.png)
+
+---
 
 ---
 
