@@ -1,340 +1,206 @@
+
+
 # 🏙️ NYC Airbnb Room Type Predictor
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Random_Forest-228B22?style=for-the-badge](https://img.shields.io/badge/Random_Forest-228B22?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" /> \</p>
+## Machine Learning-Based Airbnb Room Classification
 
+**Exploring New York City Airbnb listings through data analysis, machine learning, and interactive predictions.**
 
-### Predicting Airbnb Listing Categories with Machine Learning
+> **DATA → MACHINE LEARNING → CLASSIFICATION → PREDICTION**
 
-Understanding the relationship between location, pricing, availability, and host activity through machine learning.
+An end-to-end machine-learning web application that predicts the room type of an Airbnb listing in New York City based on its location, pricing, availability, reviews, and host-related information.
 
-**DATA → MACHINE LEARNING → PREDICTION → VISUALIZATION**
-
-An end-to-end Machine Learning application that predicts the room type of New York City Airbnb listings using listing characteristics and a trained classification pipeline.
-
-**Python · Scikit-learn · Random Forest · Pandas · FastAPI · HTML5 · CSS3 · JavaScript**
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Random_Forest-228B22?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
 
 ---
 
 ## ✨ Overview
 
-New York City has thousands of Airbnb listings, offering different types of accommodation, from entire apartments to private and shared rooms.
+New York City has a diverse Airbnb market, with listings that vary in location, price, availability, reviews, and accommodation type.
 
-The type of accommodation available in a listing can be associated with several factors, including its geographical location, nightly price, minimum stay requirements, availability, reviews, and host activity.
+**NYC Airbnb Room Type Predictor** is a machine-learning project designed to explore these listing characteristics and predict the room category of an Airbnb property.
 
-**NYC Airbnb Room Type Predictor** is a Machine Learning project developed to explore these relationships through data analysis and classification.
-
-The application accepts structured information about an Airbnb listing, sends it to a Python backend, and uses a trained Scikit-learn model to predict its room category.
-
-The project brings together:
-
-- A trained Machine Learning classification pipeline.
-- A browser-based frontend developed using HTML, CSS, and JavaScript.
-- A FastAPI backend that exposes a prediction endpoint.
-- An Airbnb listing dataset containing New York City accommodation information.
-- An interactive prediction interface with visual probability representations.
-- A supporting project guide explaining the development process.
-
-The goal is to demonstrate how a Machine Learning model can be developed, optimized, saved, integrated into an API, and presented through an interactive web application.
-
-## 🎯 The Core Idea
-
-Transform Airbnb listing information into a room type prediction through a complete Machine Learning web application.
-
-Rather than stopping at model training inside a Jupyter Notebook, this project takes the next step: integrating the trained model into a backend API and connecting it to a user-friendly frontend.
-
-## 🖥️ Application Showcase
-
-The following screenshots demonstrate the application's interface, prediction output, and backend API testing workflow.
-
-### 01. Application Homepage
-
-The main interface where users enter Airbnb listing information, including geographical location, pricing, availability, reviews, and host details.
-
-**NYC Airbnb Predictor Homepage**
-
-![Homepage](./screenshots/homepage.png)
-
-### 02. Prediction Result
-
-The prediction screen displays the most likely room category along with probability scores for the available room types.
-
-The application also uses animated building visualizations to represent the prediction results.
-
-**NYC Airbnb Prediction Result**
-
-![Prediction Result](screenshots/prediction-result.png)
-
-### 03. API Documentation and Test
-
-The FastAPI Swagger interface allows users to inspect the prediction endpoint, submit listing information, and examine the JSON response returned by the backend.
-
-**NYC Airbnb FastAPI API Test**
-
-![API Test](screenshots/api-test.png)
-
----
-
-## 🚀 What Can This Application Do?
-
-### 1. Collect Airbnb Listing Information
-
-The frontend collects the input attributes required by the Machine Learning model.
-
-**Location Information**
-- Latitude
-- Longitude
-- Neighbourhood group (Borough)
-- Neighbourhood
-
-**Pricing and Availability**
-- Price per night
-- Minimum nights required
-- Availability throughout the year
-
-**Reviews and Host Information**
-- Total number of reviews
-- Reviews per month
-- Number of listings managed by the host
-
-### 2. Process Inputs Through a Backend API
-
-The frontend sends the submitted listing information to the FastAPI backend as a structured JSON request.
-
-The backend:
-
-- Receives the prediction request.
-- Validates the submitted fields using Pydantic.
-- Organizes the input into a Pandas DataFrame.
-- Passes the input to the saved Machine Learning pipeline.
-- Generates a room type prediction.
-- Calculates prediction probabilities for each class.
-- Returns the results as a JSON response.
-
-### 3. Generate a Machine Learning Prediction
-
-The trained Scikit-learn pipeline processes the listing information and predicts one of three room categories:
-
-| Room Type | Description |
-|---|---|
-| Entire home/apt | Entire home or apartment |
-| Private room | Private room within a property |
-| Shared room | Shared accommodation |
-
-The model is loaded from `Model_Pipeline.pkl`, allowing the backend to generate predictions without retraining the model whenever the application starts.
-
-### 4. Display Prediction Probabilities
-
-In addition to the predicted room category, the backend returns probability values for the three classes.
-
-The frontend uses these values to display the prediction distribution through visual indicators and building animations.
-
-### 5. Explore Example Listings
-
-The application includes sample listing information that users can load into the form to explore the prediction functionality.
-
-### 6. Explore and Test the API
-
-FastAPI automatically generates interactive API documentation, making it possible to inspect and test the prediction endpoint through a browser.
-
----
-
-## 🏗️ System Architecture
-
-The project follows a frontend–backend–machine-learning architecture.
-
-### Architecture Layers
-
-| Layer | Responsibility |
-|---|---|
-| Presentation Layer | Collects listing information and displays predictions |
-| Frontend Logic | Handles form submissions and API communication |
-| API Layer | Receives requests and exposes the prediction endpoint |
-| Validation Layer | Validates incoming data using Pydantic |
-| Data Preparation | Structures prediction inputs using Pandas |
-| Machine Learning Layer | Generates predictions using the saved pipeline |
-| Response Layer | Returns predicted classes and probabilities |
-
-### Request Lifecycle
-
-When a user requests a prediction:
-
-1. The user enters Airbnb listing information in the browser.
-2. JavaScript collects the submitted form values.
-3. The frontend sends an HTTP POST request to `/predict`.
-4. FastAPI receives the request.
-5. Pydantic validates the submitted information.
-6. The backend creates a Pandas DataFrame using the expected feature columns.
-7. The saved Scikit-learn pipeline processes the input.
-8. The model predicts the room category.
-9. The model generates class probability values.
-10. FastAPI returns the prediction as JSON.
-11. JavaScript processes the response.
-12. The frontend displays the predicted room type and probability visualizations.
-
-### Application Flow
-
-```text
-       USER INPUT
-           |
-           v
-    HTML / CSS / JS
-           |
-           v
-     JAVASCRIPT FETCH
-           |
-           v
-      FASTAPI BACKEND
-           |
-           v
-    PYDANTIC VALIDATION
-           |
-           v
-     PANDAS DATAFRAME
-           |
-           v
-   TRAINED ML PIPELINE
-           |
-           v
-    ROOM TYPE PREDICTION
-           |
-           v
-   CLASS PROBABILITIES
-           |
-           v
-       JSON RESPONSE
-           |
-           v
-    FRONTEND VISUALIZATION
-```
-
----
-
-## 🧠 Machine Learning Workflow
-
-The Machine Learning component was developed in the Jupyter Notebook:
-
-`NYC_Airbnb_Room_Type_Predictor.ipynb`
-
-The trained model is saved as:
-
-`Model_Pipeline.pkl`
-
-### Model Integration
-
-The application uses a Scikit-learn Pipeline with a Random Forest classification model.
-
-The complete trained pipeline is serialized using Joblib and loaded by the FastAPI application.
-
-This separates model development from application execution:
-
-- **Jupyter Notebook:** Data exploration, preprocessing, model training, comparison, and evaluation.
-- **Serialized Pipeline:** Stores the fitted preprocessing and prediction workflow.
-- **FastAPI:** Loads the saved model and exposes predictions through an API.
-- **Frontend:** Provides a user-facing interface to submit listing information and view results.
-
-### Why Save the Complete Pipeline?
-
-Saving the complete preprocessing and prediction pipeline keeps the fitted transformations and classifier together.
-
-This helps ensure that incoming data follows the same preprocessing workflow used during model training.
-
-It also allows the backend to load the trained model directly instead of repeating the training process whenever the application starts.
-
----
-
-## 📊 Dataset
-
-The project uses the **New York City Airbnb Open Data (2019)** dataset.
-
-**Dataset:** `AB_NYC_2019.csv`
-
-The dataset contains information about Airbnb listings in New York City, including geographical location, prices, reviews, availability, and room categories.
-
-### Target Variable
-
-`room_type`
-
-The model predicts one of the following categories:
+The application accepts listing information through an interactive web interface and uses a trained Scikit-learn classification pipeline to predict one of three categories:
 
 - Entire home/apt
 - Private room
 - Shared room
 
-### Features Used for Prediction
+The project brings together:
 
-| Feature | Description |
+- A dataset containing New York City Airbnb listings.
+- Exploratory Data Analysis and data preprocessing.
+- Multiple machine-learning classification algorithms.
+- An optimized Random Forest pipeline.
+- A FastAPI backend for prediction requests.
+- A browser-based frontend built with HTML, CSS, and JavaScript.
+- Prediction probabilities displayed through an interactive interface.
+
+The goal is to demonstrate how a complete machine-learning workflow can move beyond notebook experimentation and become an interactive web application.
+
+## 🎯 The Core Idea
+
+**Use Airbnb listing characteristics to predict the type of accommodation through a machine-learning-powered web application.**
+
+Rather than stopping at model training, this project integrates the trained model into a backend API and connects it to a frontend where users can submit listing information and explore prediction results.
+
+---
+
+## 🖥️ Application Showcase
+
+The following screenshots demonstrate the application interface, prediction output, and backend API testing workflow.
+
+### 01. Application Homepage
+
+The main interface where users enter Airbnb listing information.
+
+![NYC Airbnb Predictor Homepage](./screenshots/homepage.png)
+
+### 02. Prediction Result
+
+The prediction screen displaying the predicted room category and probability information.
+
+![NYC Airbnb Prediction Result](./screenshots/prediction-result.png)
+
+### 03. API Documentation and Testing
+
+The FastAPI Swagger interface used to inspect and test the prediction endpoint.
+
+![NYC Airbnb FastAPI Test](./screenshots/api-test.png)
+
+---
+
+## 🚀 What Can the Application Do?
+
+### 1. Collect Airbnb Listing Information
+
+The frontend collects listing attributes used by the machine-learning model, including:
+
+- Latitude and longitude.
+- Price.
+- Minimum nights.
+- Number of reviews.
+- Reviews per month.
+- Calculated host listings count.
+- Availability throughout the year.
+- Neighbourhood group.
+- Neighbourhood.
+
+### 2. Process Inputs Through a Backend API
+
+The frontend sends the submitted listing information to the FastAPI backend.
+
+The backend:
+
+- Receives the prediction request.
+- Validates the submitted information.
+- Organizes the input into the format expected by the model.
+- Passes the input through the saved machine-learning pipeline.
+- Returns the predicted room type and probability information.
+
+### 3. Generate a Machine-Learning Prediction
+
+The trained Random Forest pipeline classifies the Airbnb listing into one of three room categories.
+
+The saved model is loaded from:
+
+`Model_Pipeline.pkl`
+
+This allows the application to use the trained pipeline without retraining the model whenever the backend starts.
+
+### 4. Display Prediction Probabilities
+
+The application displays the predicted room category along with probability scores for the available classes.
+
+### 5. Explore Example Listings
+
+Users can explore the interface using example listing information and see how the prediction workflow operates.
+
+### 6. Test the Backend API
+
+FastAPI provides interactive API documentation, allowing users to inspect and test the prediction endpoint through a browser.
+
+---
+
+## 🏗️ System Architecture
+
+The application follows a frontend–backend–machine-learning architecture.
+
+```mermaid
+flowchart TD
+    A["User"] --> B["HTML / CSS / JavaScript Frontend"]
+    B -->|"HTTP POST /predict"| C["FastAPI Backend"]
+    C --> D["Input Validation"]
+    D --> E["Listing Data Preparation"]
+    E --> F["Saved Scikit-learn Pipeline"]
+    F --> G["Random Forest Classifier"]
+    G --> H["Predicted Room Type"]
+    G --> I["Class Probabilities"]
+    H --> J["JSON API Response"]
+    I --> J
+    J --> B
+    B --> K["Prediction Result Display"]
+```
+
+### Architecture Layers
+
+| Layer | Responsibility |
 |---|---|
-| Latitude | Geographical latitude of the listing |
-| Longitude | Geographical longitude of the listing |
-| Price | Nightly listing price |
-| Minimum nights | Minimum nights required for a booking |
-| Number of reviews | Total listing reviews |
-| Reviews per month | Average monthly reviews |
-| Calculated host listings count | Number of listings managed by the host |
-| Availability 365 | Available days throughout the year |
-| Neighbourhood group | NYC borough |
-| Neighbourhood | Specific neighbourhood |
+| Presentation layer | Collects listing information and displays predictions |
+| Frontend logic | Handles form submissions and API communication |
+| API layer | Receives prediction requests through FastAPI |
+| Data preparation | Structures input features for the trained pipeline |
+| Machine-learning layer | Classifies listings using the saved model |
+| Prediction output | Returns the predicted class and probability information |
 
-### Dataset Considerations
+### Request Lifecycle
 
-- The dataset is used for educational Machine Learning experimentation.
-- Listing information reflects the dataset's collection period.
-- Predictions depend on the quality and limitations of the training data.
-- The model does not represent live Airbnb inventory or current accommodation prices.
+When a user requests a prediction:
 
----
-
-## 🔍 Exploratory Data Analysis
-
-The dataset was explored using Pandas, Matplotlib, and Seaborn.
-
-The analysis focused on understanding the distribution of Airbnb listings and identifying patterns in the features used for classification.
-
-Key analysis areas included:
-
-- Dataset structure and statistical summaries.
-- Missing value analysis.
-- Room type distribution.
-- Price distribution across room categories.
-- Numerical feature distributions.
-- Neighbourhood group distribution.
-- Correlation analysis.
-- Geographical distribution of Airbnb listings.
+1. The user enters Airbnb listing details in the browser.
+2. JavaScript collects the submitted values.
+3. The frontend sends an HTTP POST request to `/predict`.
+4. FastAPI receives the request.
+5. The backend validates and prepares the input data.
+6. The saved Scikit-learn pipeline processes the listing information.
+7. The Random Forest classifier predicts the room category.
+8. The backend generates the prediction response.
+9. FastAPI returns the result as JSON.
+10. The frontend displays the predicted category and probabilities.
 
 ---
 
-## ⚙️ Data Preprocessing
+## 🧠 Machine Learning Workflow
 
-Data preprocessing was performed to prepare the dataset for Machine Learning.
+The machine-learning component was developed in the Jupyter notebook:
 
-The workflow included:
+`NYC_Airbnb_Room_Type_Predictor.ipynb`
 
-1. Removing irrelevant columns that were not required for prediction.
-2. Handling missing values in relevant features.
-3. Managing extreme values in numerical variables.
-4. Separating independent variables and the target variable.
-5. Splitting the dataset into training and testing sets using stratified sampling.
-6. Building separate preprocessing pipelines for numerical and categorical features.
+The trained pipeline is saved as:
 
-### Preprocessing Techniques
+`Model_Pipeline.pkl`
 
-**Numerical Features**
+### 1. Model Development
 
-- Median imputation.
-- StandardScaler normalization.
+The project explores and compares multiple classification algorithms:
 
-**Categorical Features**
+- Logistic Regression.
+- Decision Tree.
+- Random Forest.
+- Gradient Boosting.
 
-- Most frequent value imputation.
-- OneHotEncoder with unknown-category handling.
+### 2. Model Comparison
 
-A `ColumnTransformer` was used to combine the numerical and categorical preprocessing workflows.
-
----
-
-## 🤖 Model Development
-
-Four classification algorithms were evaluated during model development.
+The models were evaluated using cross-validation accuracy and Macro F1-score.
 
 | Algorithm | Cross-Validation Accuracy | Macro F1 |
 |---|---:|---:|
@@ -343,11 +209,13 @@ Four classification algorithms were evaluated during model development.
 | Random Forest | 84.9% | 73.4% |
 | Gradient Boosting | 85.0% | 70.5% |
 
-Random Forest was selected for further hyperparameter optimization using `RandomizedSearchCV`, with Macro F1 as the scoring metric.
+Random Forest was selected for further hyperparameter optimization, considering its overall classification performance and Macro F1-score.
 
-### Hyperparameter Optimization
+### 3. Hyperparameter Optimization
 
-The following parameters were explored:
+RandomizedSearchCV was used to explore Random Forest hyperparameters.
+
+The parameters included:
 
 - `n_estimators`
 - `max_depth`
@@ -355,26 +223,129 @@ The following parameters were explored:
 
 Best parameters obtained:
 
-| Parameter | Value |
+| Parameter | Best Value |
 |---|---|
-| n_estimators | 100 |
-| max_depth | None |
-| min_samples_split | 2 |
+| `n_estimators` | 100 |
+| `max_depth` | None |
+| `min_samples_split` | 2 |
 
----
+### 4. Model Evaluation
 
-## 📈 Model Performance
-
-The optimized Random Forest pipeline was evaluated on a held-out test dataset.
+The optimized pipeline was evaluated using a held-out test dataset.
 
 | Evaluation Metric | Score |
 |---|---:|
 | Test Accuracy | 85.52% |
 | Test Macro F1-Score | 74.11% |
 
-Additional evaluation included a confusion matrix to examine classification performance across the three room categories.
+A confusion matrix was also used to examine classification performance across the three room categories.
 
-These results represent the model's performance on the evaluation dataset and do not guarantee equivalent performance on new or live Airbnb listings.
+*These are the evaluation figures recorded in the project's existing model documentation.*
+
+### Prediction Flow
+
+```mermaid
+flowchart LR
+    A["Airbnb Listing Data"] --> B["Data Preprocessing"]
+    B --> C["Feature Transformation"]
+    C --> D["Random Forest Model"]
+    D --> E["Room Type Prediction"]
+    D --> F["Class Probabilities"]
+    E --> G["Prediction Result"]
+    F --> G
+```
+
+### Why Save the Pipeline?
+
+Saving the complete preprocessing and modelling pipeline helps keep the transformations and prediction workflow together.
+
+The application loads the serialized pipeline using Joblib and uses it to process new listing information.
+
+This separates model development from application execution:
+
+- **Notebook:** data analysis, experimentation, and model training.
+- **Serialized pipeline:** stores the fitted preprocessing and classification workflow.
+- **FastAPI:** loads the trained pipeline and exposes predictions.
+- **Frontend:** provides an interactive interface for submitting listing information.
+
+---
+
+## 📊 Dataset
+
+The project uses the **New York City Airbnb Open Data (2019)** dataset.
+
+| Dataset Information | Details |
+|---|---|
+| Dataset | NYC Airbnb Open Data |
+| Original file | `AB_NYC_2019.csv` |
+| Records | 48,895 |
+| Original features | 16 |
+| Target variable | `room_type` |
+
+### Target Classes
+
+| Room Type | Description |
+|---|---|
+| Entire home/apt | Entire home or apartment |
+| Private room | Private room within a property |
+| Shared room | Shared accommodation |
+
+### Features Used for Prediction
+
+- Latitude.
+- Longitude.
+- Price.
+- Minimum nights.
+- Number of reviews.
+- Reviews per month.
+- Calculated host listings count.
+- Availability throughout the year.
+- Neighbourhood group.
+- Neighbourhood.
+
+---
+
+## 🔍 Exploratory Data Analysis
+
+Exploratory Data Analysis was performed using Pandas, Matplotlib, and Seaborn.
+
+The analysis included:
+
+- Dataset structure and statistical summaries.
+- Missing value analysis.
+- Room type distribution.
+- Price distribution across room categories.
+- Numerical feature distributions.
+- Neighbourhood group distribution.
+- Correlation heatmap.
+- Geographical distribution of Airbnb listings.
+
+These steps helped explore the dataset and understand the characteristics of the Airbnb market before model development.
+
+---
+
+## ⚙️ Data Preprocessing
+
+The following preprocessing steps were performed:
+
+1. Removed irrelevant columns, such as listing IDs, names, host IDs, and last review dates.
+2. Handled missing values in `reviews_per_month` by filling them with zero.
+3. Capped extreme values in price and minimum nights using the 99th percentile.
+4. Separated the input features and target variable.
+5. Split the dataset into training and testing sets using stratified sampling.
+6. Created separate preprocessing pipelines for numerical and categorical features.
+
+### Numerical Features
+
+- Median imputation.
+- StandardScaler normalization.
+
+### Categorical Features
+
+- Most frequent value imputation.
+- OneHotEncoder with unknown-category handling.
+
+A **ColumnTransformer** was used to combine the numerical and categorical preprocessing pipelines.
 
 ---
 
@@ -383,20 +354,22 @@ These results represent the model's performance on the evaluation dataset and do
 | Technology | Role in the Project |
 |---|---|
 | Python | Core programming language |
-| Scikit-learn | Machine Learning pipeline and classification |
-| Random Forest | Room type classification algorithm |
-| Pandas | Data manipulation and prediction input preparation |
+| Pandas | Data manipulation and analysis |
 | NumPy | Numerical computing |
 | Matplotlib | Data visualization |
-| Seaborn | Exploratory data analysis |
-| Joblib | Saving and loading the trained model |
-| FastAPI | Backend API and request handling |
-| Pydantic | Request-data validation |
-| Uvicorn | ASGI server |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine-learning models and pipelines |
+| Random Forest | Final classification algorithm |
+| RandomizedSearchCV | Hyperparameter optimization |
+| Joblib | Saving and loading the trained pipeline |
+| FastAPI | Backend API development |
+| Pydantic | Request validation |
+| Uvicorn | Running the FastAPI application |
 | HTML5 | Frontend structure |
 | CSS3 | Frontend styling |
 | JavaScript | Form handling and API communication |
 | Jupyter Notebook | Model development and experimentation |
+| VS Code | Development environment |
 
 ---
 
@@ -406,33 +379,33 @@ These results represent the model's performance on the evaluation dataset and do
 NYC-Airbnb-Room-Type-Predictor/
 │
 ├── screenshots/
-│   ├── api-test.png
 │   ├── homepage.png
-│   └── prediction-result.png
+│   ├── prediction-result.png
+│   └── api-test.png
 │
 ├── Model_Pipeline.pkl
-│   └── Trained Machine Learning pipeline
+│   └── Trained machine-learning pipeline
 │
 ├── NYC_Airbnb_Room_Type_Predictor.ipynb
-│   └── Data analysis, preprocessing, and model development
-│
-├── index.html
-│   └── Main web application interface
+│   └── Data analysis and model development
 │
 ├── main.py
 │   └── FastAPI backend and prediction endpoint
 │
-├── requirements.txt
-│   └── Python dependencies with pinned versions
-│
-├── script.js
-│   └── Form handling and backend API communication
+├── index.html
+│   └── Main web application interface
 │
 ├── style.css
-│   └── Frontend styling and responsive design
+│   └── Frontend styling
+│
+├── script.js
+│   └── Form handling and API communication
+│
+├── requirements.txt
+│   └── Python dependencies
 │
 ├── the_build_line_guide.html
-│   └── Interactive guide explaining the project development workflow
+│   └── Project development guide
 │
 └── README.md
     └── Project documentation
@@ -448,32 +421,27 @@ The backend is powered by FastAPI.
 
 | Method | Endpoint | Purpose |
 |---|---|---|
-| GET | `/` | Root endpoint and API availability check |
-| POST | `/predict` | Accepts listing information and returns a room type prediction |
+| GET | `/` | Checks API availability |
+| POST | `/predict` | Predicts the Airbnb room type |
 
 ### Prediction Endpoint
 
-`POST /predict`
+**POST** `/predict`
 
-The endpoint accepts structured Airbnb listing information and returns:
-
-- Predicted room type.
-- Probability values for the available room categories.
+The endpoint accepts structured Airbnb listing information and returns the predicted room category along with probability information.
 
 ### Interactive API Documentation
 
 After starting the backend, open:
 
-```text
-http://127.0.0.1:8000/docs
-```
+[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
 FastAPI's Swagger UI allows users to:
 
-- Inspect the prediction endpoint.
-- View the request schema.
+- Inspect the available endpoints.
+- View the prediction request schema.
 - Submit test listing information.
-- Examine the JSON response.
+- Inspect the JSON prediction response.
 
 ---
 
@@ -488,43 +456,37 @@ Follow these instructions to run the project locally.
 - A web browser.
 - Project files downloaded or cloned from GitHub.
 
-### 1. Get the Project
-
-Clone the repository:
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/your-username/NYC-Airbnb-Room-Type-Predictor.git
 ```
 
-Navigate to the project directory:
+### 2. Navigate to the Project Directory
 
 ```bash
 cd NYC-Airbnb-Room-Type-Predictor
 ```
 
-Alternatively, download the repository as a ZIP file and extract it.
-
-### 2. Create a Virtual Environment
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-Activate it on Windows:
+Activate the environment on Windows:
 
 ```bash
 venv\Scripts\activate
 ```
 
-### 3. Install Dependencies
-
-Open a terminal in the project directory and run:
+### 4. Install Dependencies
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-### 4. Start the FastAPI Backend
+### 5. Start the FastAPI Backend
 
 In the first terminal, run:
 
@@ -538,13 +500,7 @@ The backend should be available at:
 http://127.0.0.1:8000
 ```
 
-Open the API documentation at:
-
-```text
-http://127.0.0.1:8000/docs
-```
-
-### 5. Start the Frontend
+### 6. Start the Frontend
 
 Open a second terminal in the same project directory and run:
 
@@ -552,7 +508,7 @@ Open a second terminal in the same project directory and run:
 python -m http.server 5500
 ```
 
-### 6. Open the Application
+### 7. Open the Application
 
 Visit:
 
@@ -562,89 +518,82 @@ http://127.0.0.1:5500/index.html
 
 Keep both terminal processes running while using the application.
 
-### 7. Make a Prediction
+### 8. Make a Prediction
 
 1. Open the application in your browser.
-2. Enter the required Airbnb listing information.
-3. Alternatively, load one of the example listings.
-4. Submit the form.
-5. The frontend sends the information to the FastAPI backend.
-6. The backend runs the saved Machine Learning pipeline.
-7. The predicted room type and probability values are returned.
-8. The frontend displays the prediction results.
+2. Enter the Airbnb listing details.
+3. Submit the form.
+4. The frontend sends the listing information to the FastAPI backend.
+5. The backend runs the saved machine-learning pipeline.
+6. The predicted room type and probabilities are returned.
+7. The frontend displays the prediction result.
 
 ---
 
 ## 📦 Python Dependencies
 
-The project's `requirements.txt` specifies the following package versions:
+The project dependencies are listed in:
 
-```text
-fastapi==0.115.6
-uvicorn[standard]==0.34.0
-pydantic==2.10.4
-pandas==2.2.3
-scikit-learn==1.6.1
-joblib==1.4.2
-```
+`requirements.txt`
 
-Install all dependencies using:
+Install them using:
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-**Compatibility note:** The serialized Scikit-learn model should be loaded using a compatible Scikit-learn environment. Changing package versions can introduce model-loading or prediction compatibility issues.
+The `requirements.txt` file is the source of truth for the package versions used by this project.
 
 ---
 
 ## 🧪 Example API Request
 
-The following is an illustrative request for the `/predict` endpoint.
+The following fields illustrate the general input features used by the model. The exact field names, data types, and allowed categorical values should be taken from the live FastAPI `/docs` request schema.
 
 ```json
 {
-  "latitude": 40.7484,
-  "longitude": -73.9857,
-  "price": 120,
+  "latitude": 40.7128,
+  "longitude": -74.0060,
+  "price": 150,
   "minimum_nights": 2,
-  "number_of_reviews": 84,
-  "reviews_per_month": 2.3,
-  "calculated_host_listings_count": 1,
-  "availability_365": 210,
+  "number_of_reviews": 25,
+  "reviews_per_month": 1.5,
+  "calculated_host_listings_count": 2,
+  "availability_365": 180,
   "neighbourhood_group": "Manhattan",
-  "neighbourhood": "Midtown"
+  "neighbourhood": "Harlem"
 }
 ```
 
-The API returns a JSON response containing the predicted room type and probability values.
-
-The example values are illustrative. The actual API schema and model's expected categorical values should be followed when submitting requests.
+The values above are illustrative only. Use the actual API schema and model's expected categories when testing your application.
 
 ---
 
-## 🔐 Security, Privacy, and Responsible Use
+## 🔐 Security and Responsible Use
 
-This project is intended for educational and portfolio demonstration.
+This project is intended for educational, experimental, and portfolio demonstration.
 
 - Do not commit API keys, passwords, or private credentials.
-- Verify dataset licensing before redistributing the original dataset.
-- Do not treat predictions as guaranteed classifications of real-world listings.
-- Predictions depend on the training dataset and modelling decisions.
-- The model does not access live Airbnb listing information.
-- Avoid using the predictions as the sole basis for accommodation or financial decisions.
+- Do not include confidential or personally identifiable information.
+- Check the dataset's original licence before redistributing it.
+- Treat model predictions as estimates rather than guaranteed classifications.
+- Be aware that model predictions depend on the quality and limitations of the training dataset.
+- Avoid using predictions as the sole basis for financial or business decisions.
+
+---
 
 ## ⚖️ Current Scope and Limitations
 
-The application demonstrates an end-to-end Machine Learning workflow, but it has certain limitations:
+The project demonstrates an end-to-end machine-learning classification application.
 
-- The model is trained using historical Airbnb listing data.
-- The predictions may not represent current market conditions.
-- Model performance depends on the quality and distribution of the training data.
-- Unseen neighbourhoods or unusual listing characteristics may affect prediction reliability.
-- Probability scores are model estimates, not guarantees of correctness.
-- The frontend currently expects the backend at `http://127.0.0.1:8000`, so public deployment requires updating the API configuration.
-- The application does not connect to Airbnb's live listing database.
+Current considerations:
+
+- Predictions depend on the features supplied by the user.
+- The model was trained using a particular dataset and may not generalize to every Airbnb listing.
+- Neighbourhood and market characteristics can change over time.
+- Prediction probabilities are model outputs, not guarantees of correctness.
+- The application currently uses a local backend address for frontend communication.
+- The saved model pipeline should be loaded with a compatible Scikit-learn environment.
 
 ---
 
@@ -652,70 +601,62 @@ The application demonstrates an end-to-end Machine Learning workflow, but it has
 
 Potential directions for extending the project include:
 
-- Public deployment of the frontend and backend.
-- Interactive geographical visualizations of Airbnb listings.
-- Additional model experimentation and performance improvements.
-- Feature-importance and model-explainability visualizations.
-- Improved input validation and error handling.
-- Automated backend API testing.
-- More detailed prediction explanations.
-- Integration with updated Airbnb datasets.
+- Deploy the application for public access.
+- Add interactive geographical visualizations of Airbnb listings.
+- Include more detailed model evaluation reports.
+- Explore additional classification algorithms.
+- Add feature-importance and model-explainability visualizations.
+- Improve input validation and error handling.
+- Add automated tests for the API and frontend.
+- Improve accessibility and responsive design.
+- Track model and dataset versions.
 
 ---
 
-## 🎓 Learning Outcomes
+## 🎓 Engineering Concepts Demonstrated
 
-Through this project, I gained practical experience in:
+This project brings together practical concepts from machine learning and full-stack development:
 
-- Exploratory Data Analysis and data preprocessing.
-- Building and comparing classification algorithms.
-- Developing Scikit-learn preprocessing pipelines.
-- Combining numerical and categorical transformations using ColumnTransformer.
-- Random Forest classification.
-- Hyperparameter optimization using RandomizedSearchCV.
-- Model evaluation using Accuracy and Macro F1-Score.
-- Saving and loading trained pipelines using Joblib.
-- Building REST APIs using FastAPI.
-- Validating API requests using Pydantic.
-- Integrating Python Machine Learning models with HTML, CSS, and JavaScript.
-- Working with JSON requests and responses.
-- Creating interactive prediction visualizations.
-- Developing an end-to-end Machine Learning web application.
-
----
-
-## 📖 The Build Line
-
-The project also includes an interactive development guide:
-
-`the_build_line_guide.html`
-
-This guide explains the journey from raw data to a working Machine Learning application, covering the major stages of development and integration.
-
-It provides an additional way to understand how the individual project components fit together.
+- Exploratory Data Analysis.
+- Data cleaning and preprocessing.
+- Supervised machine-learning classification.
+- Logistic Regression and Decision Tree modelling.
+- Random Forest and Gradient Boosting.
+- Scikit-learn Pipelines.
+- ColumnTransformer.
+- OneHotEncoder and StandardScaler.
+- Hyperparameter tuning with RandomizedSearchCV.
+- Model evaluation using Accuracy and Macro F1-score.
+- Model serialization with Joblib.
+- REST API development using FastAPI.
+- Pydantic request validation.
+- Frontend/backend integration.
+- HTTP requests and JSON data exchange.
+- Interactive prediction visualization.
 
 ---
 
 ## 👨‍💻 About the Project
 
-**NYC Airbnb Room Type Predictor** is an end-to-end Machine Learning classification project developed to explore Airbnb listing characteristics and predict accommodation categories.
+**NYC Airbnb Room Type Predictor** is an end-to-end machine-learning classification project built to explore New York City's Airbnb listing data.
 
-It connects a trained Scikit-learn pipeline to a FastAPI backend and an interactive browser-based frontend, creating a complete workflow from user input to model-generated predictions.
+It combines data analysis, machine-learning model development, hyperparameter optimization, API development, and frontend integration into one application.
 
-The project demonstrates more than model training: it showcases how to preprocess data, compare algorithms, optimize a classifier, save a trained pipeline, expose it through an API, and integrate it into a functional web application.
+The project demonstrates more than model training: it showcases how a trained classification pipeline can be saved, connected to a backend API, and presented through an interactive web interface.
 
 ### The Goal
 
-Turn Airbnb listing data into meaningful Machine Learning predictions through an interactive and accessible web application.
+**Transform Airbnb listing data into an interactive machine-learning prediction experience.**
 
 ---
 
-🏙️ **NYC Airbnb Room Type Predictor**
+**🏙️ NYC Airbnb Room Type Predictor**
 
-*From Airbnb listing data to Machine Learning predictions.*
+*From Airbnb data to machine-learning predictions.*
 
 Built with Python · Scikit-learn · Random Forest · Pandas · FastAPI · HTML · CSS · JavaScript
 
 ---
 
 ⭐ If you find this project interesting, consider giving the repository a star!
+
